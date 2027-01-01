@@ -1,0 +1,5 @@
+== omar129 tries to list /srv/sales129
+ls: cannot open directory '/srv/sales129': Permission denied
+== long listing of /srv/sales129
+total 4
+-rw-rw-r-- 1 ali129 sales129 33 Jan  1 08:30 target.txt
