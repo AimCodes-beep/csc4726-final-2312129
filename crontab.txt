@@ -1,0 +1,2 @@
+30 2 * * * /home/aiman/csc4726-final-2312129/backup.sh sales129
+30 2 * * * /home/aiman/csc4726-final-2312129/backup.sh hr129
